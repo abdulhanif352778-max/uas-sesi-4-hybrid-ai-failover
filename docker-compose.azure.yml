@@ -11,8 +11,10 @@ services:
       - WORKER_NAME=cloud-backup
       - NODE_ROLE=cloud-backup
       - TIER_ROLE=backup
+      - DATA_DIR=/app/data
       - STATS_DIR=/app/data
       - STATS_FILE=/app/data/stats.json
+      - ORT_NUM_THREADS=1
     volumes:
       - azure_backup_stats:/app/data
     expose:

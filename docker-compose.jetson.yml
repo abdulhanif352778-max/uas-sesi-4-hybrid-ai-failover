@@ -11,8 +11,10 @@ services:
       - WORKER_NAME=edge-primary-1
       - NODE_ROLE=edge-primary
       - TIER_ROLE=primary
+      - DATA_DIR=/app/data
       - STATS_DIR=/app/data
       - STATS_FILE=/app/data/stats.json
+      - ORT_NUM_THREADS=2
     volumes:
       - edge_shared_stats:/app/data
     expose:
@@ -31,8 +33,10 @@ services:
       - WORKER_NAME=edge-primary-2
       - NODE_ROLE=edge-primary
       - TIER_ROLE=primary
+      - DATA_DIR=/app/data
       - STATS_DIR=/app/data
       - STATS_FILE=/app/data/stats.json
+      - ORT_NUM_THREADS=2
     volumes:
       - edge_shared_stats:/app/data
     expose:
